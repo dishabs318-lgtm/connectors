@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/automation?secret=REPLACE_WITH_CRON_SECRET",
+      "schedule": "*/10 * * * *"
+    }
+  ]
+}
